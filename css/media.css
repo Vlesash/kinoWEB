@@ -1,0 +1,111 @@
+@media (max-width: 768px) {
+  .burger-btn {
+    display: flex;
+    z-index: 1001; 
+  }
+
+  .header__navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--main-color);
+    flex-direction: column;
+    gap: 0; 
+    padding: 0;
+    z-index: 1000;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  }
+
+  .header__navigation.open {
+    display: flex;
+  }
+
+  .header__nav-link {
+    width: 100%;
+    text-align: center;
+    padding: 20px; 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0; 
+  }
+
+  .header__nav-link.active {
+    background: var(--accent-color);
+    box-shadow: none;
+  }
+
+  .header__cta {
+    display: none;
+  }
+
+
+
+
+  .film-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .film-poster {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .film-info h1 {
+    font-size: 28px;
+  }
+  .person-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  #person-photo {
+    width: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__wrapper {
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer__contacts,
+  .contacts__list {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer__polite, 
+  .footer__kopirait {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .logo-subtitle {
+    display: none;
+  }
+  .subscribe__form {
+    flex-direction: column;
+  }
+  .subscribe__wrapper {
+    padding: 20px;
+  }
+}
+

@@ -1,0 +1,10 @@
+.section-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--link-color);
+  margin: 40px 0;
+  padding-left: 15px;
+  border-left: 6px solid var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
