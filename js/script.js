@@ -98,3 +98,14 @@ function renderMovies(movies) {
         </a>
     `).join('');
 }
+const subscribeForm = document.querySelector('.subscribe__form');
+
+if (subscribeForm) {
+  subscribeForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const emailInput = subscribeForm.querySelector('.subscribe__input');
+    console.log("Новая подписка на рассылку:", emailInput.value);
+    emailInput.value = "";
+    alert("Спасибо за подписку!");
+  });
+}

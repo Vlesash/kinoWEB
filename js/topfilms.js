@@ -71,3 +71,4 @@ document.getElementById('next-top').onclick = () => {
 };
 
 fetchTopMovies(topCurrentPage);
+
